@@ -1,11 +1,12 @@
-#### Awesome Lists
+#### What I'm into right now
 
-- [awesome-mac](https://github.com/abordage/awesome-mac) - Curated collection of macOS applications and tools
-- [awesome-mcp](https://github.com/abordage/awesome-mcp) - Curated collection of MCP servers, clients, and frameworks
-- [awesome-go](https://github.com/abordage/awesome-go) - Curated collection of Go libraries, tools, and applications
-- [awesome-selfhosted](https://github.com/abordage/awesome-selfhosted) - Curated collection of software you run yourself
-- [awesome-garmin](https://github.com/abordage/awesome-garmin) - Curated collection of Garmin Connect IQ apps and tools
-- [awesome-home-assistant](https://github.com/abordage/awesome-home-assistant) - Curated Home Assistant apps and tools
+- [awesome-indoor-cycling](https://github.com/abordage/awesome-indoor-cycling) - Smart trainers, FTMS stacks, and virtual rides
+- [awesome-mac](https://github.com/abordage/awesome-mac) - Apps and utilities that make a Mac feel finished
+- [awesome-mcp](https://github.com/abordage/awesome-mcp) - MCP servers, clients, and frameworks worth wiring up
+- [awesome-go](https://github.com/abordage/awesome-go) - Go libraries and tools I keep reaching for
+- [awesome-selfhosted](https://github.com/abordage/awesome-selfhosted) - Software you run on your own iron instead of SaaS
+- [awesome-garmin](https://github.com/abordage/awesome-garmin) - Connect IQ watch faces, data fields, and gadgets
+- [awesome-home-assistant](https://github.com/abordage/awesome-home-assistant) - Integrations, dashboards, and add-ons for Home Assistant
 
 #### GitHub Actions
 
