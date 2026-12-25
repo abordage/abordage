@@ -1,5 +1,6 @@
 #### Interests
 
+- [awesome-nas](https://github.com/abordage/awesome-nas) - NAS operating systems, vendor tools, and storage stacks
 - [awesome-agentic-development](https://github.com/abordage/awesome-agentic-development) - Methodologies, spec-driven kits, and process skills
 - [awesome-mcp](https://github.com/abordage/awesome-mcp) - MCP servers, clients, and frameworks worth wiring up
 - [awesome-go](https://github.com/abordage/awesome-go) - Go libraries and tools I keep reaching for
